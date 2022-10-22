@@ -48,6 +48,21 @@ El siguiente diagrma consta de 3 tanques pequeños para el almacenamiento de fer
 <img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fad0657d-e6d0-467a-acf8-dd84c6b0a896/Untitled.png" width="300">
 </p>
 
+## Ubicación Sistema de Riego
+
+### Ubicación de las PCBs y Actuadores
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365798-eb05c0c2-0d9e-4455-b4ed-67e99c3083cf.jpg" width="800">
+</p>
+
+### Distribución Tanques de Riego y Fertilizantes
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365835-40954c4b-5103-446d-bd2d-cad29684ef59.jpg" width="800">
+</p>
+
+
 
 ## Gestión de Tiempos
 
