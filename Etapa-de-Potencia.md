@@ -1,6 +1,6 @@
 ## Etapa de Potencia
 
-Especificaciones de las Bombas y Electroválvulas
+Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 electroválvulas, cuyas características se ilustran a continuación:
 
 ### Electroválvula
 
