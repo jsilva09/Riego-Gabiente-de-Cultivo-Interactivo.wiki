@@ -20,17 +20,44 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 ### Esquema Circuito de Potencia
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197364890-22ac68af-58ec-449a-bdd9-9aa664526d02.jpg" width="1000">
+<img src="https://user-images.githubusercontent.com/82488285/197364890-22ac68af-58ec-449a-bdd9-9aa664526d02.jpg" width="900">
+</p>
+
+### Esquema Circuito Para el Uso de las Bombas/Electroválvulas
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365258-d0cc4148-eca0-480f-ade0-327447f70b19.jpg" width="700">
+</p>
+
+
+## Ruteo
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365373-4bfaf9d4-96a6-4317-a373-62b8905da6cb.jpg" width="700">
+</p>
+
+## Placa 3D
+
+### Cara Frontal
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365398-7750de85-f1d6-4575-9489-6bd17123d1af.jpg" width="700">
+</p>
+
+### Cara Posterior
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365437-dcc9f772-e573-4493-aa49-59c4c3ae5ac4.jpg" width="700">
 </p>
 
 
 ## Normas
 
-**Normas para Sistemas de Riego**
+**Normas para la Construcción de la Placa**
 
-- Los fertilizantes y su uso. (FAO,ifa)
-- Manual de normas técnicas colombianas para sistemas de riego y drenaje adoptado en la res. 00132 de 2021 del ministerio de agricultura.
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/197365333-e2715385-4ac4-428b-9279-3780a871fb53.jpg" width="500">
+</p>
 
 
 
