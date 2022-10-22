@@ -57,6 +57,8 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 
 **Normas para la Construcción de la Placa**
 
+Teniendo en cuenta las normas que se encuentran en [[1]](https://drive.google.com/file/d/1sRoVv3UpkkW9lRWvpXItrszYJ7POOIxs/view), se configuraron los siguientes parámetros en KiCad:
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/82488285/197365333-e2715385-4ac4-428b-9279-3780a871fb53.jpg" width="500">
 </p>
@@ -66,4 +68,6 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 
 ## Pruebas
 
+## Referencias
 
+[1]   IPC Designer Certification CID, "IPC PCB Designers Certification - Study Guide", Designers Council, 2016. Disponible en: https://drive.google.com/file/d/1sRoVv3UpkkW9lRWvpXItrszYJ7POOIxs/view
