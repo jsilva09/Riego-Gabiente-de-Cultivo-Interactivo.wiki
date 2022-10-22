@@ -52,6 +52,15 @@ El siguiente diagrma consta de 3 tanques pequeños para el almacenamiento de fer
 ## Gestión de Tiempos
 
 
+
+## Normas
+
+**Normas para Sistemas de Riego**
+
+- Los fertilizantes y su uso. (FAO,ifa)
+- Manual de normas técnicas colombianas para sistemas de riego y drenaje adoptado en la res. 00132 de 2021 del ministerio de agricultura.
+
+
 ## Referencias
 
 [1]    Servicio de Información Agroalimentaria y Pesquera, “El fertirriego”, Gobierno de México, 2016. Disponible en: [https://www.gob.mx/siap/articulos/el-fertirriego](https://www.gob.mx/siap/articulos/el-fertirriego)
