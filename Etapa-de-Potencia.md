@@ -15,7 +15,7 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 - RPM: 450 RPM/ Min
 - Caudal Max: 20 a 27 mL / s
 
-## Esquemáticos
+## [Esquemáticos](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
 
 ### Esquema Circuito de Potencia
 
@@ -23,7 +23,7 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 <img src="https://user-images.githubusercontent.com/82488285/197364890-22ac68af-58ec-449a-bdd9-9aa664526d02.jpg" width="900">
 </p>
 
-### [Esquema Circuito](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/main/Imagenes/Esquematico%20Circuito%20de%20Potencia.jpg) Para el Uso de las Bombas/Electroválvulas
+### Esquema Circuito Para el Uso de las Bombas/Electroválvulas
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/82488285/197365258-d0cc4148-eca0-480f-ade0-327447f70b19.jpg" width="700">
@@ -32,13 +32,13 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 
 
 
-## Ruteo
+## [Ruteo](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia/gerbers)
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/82488285/197365373-4bfaf9d4-96a6-4317-a373-62b8905da6cb.jpg" width="700">
 </p>
 
-## Placa 3D
+## [Placa 3D](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
 
 ### Cara Frontal
 
@@ -53,7 +53,7 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 </p>
 
 
-## Normas
+## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
 
 **Normas para la Construcción de la Placa**
 
