@@ -46,8 +46,9 @@ El siguiente diagrma consta de 3 tanques pequeños para el almacenamiento de fer
 ### Diagrama Funcional
 
 <p align="center">
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/91ad9358-1ce4-4022-8195-d75ddad7d808/2.jfif" width="300">
+<img src="https://user-images.githubusercontent.com/82488285/197366864-a2e8c7bf-1ff4-4403-8b10-509d1a9333b7.jpg" width="800">
 </p>
+
 
 
 ### Diagrama de Flujo
