@@ -26,4 +26,8 @@ jjj
 
 ## Conectores
 ### RJ45
+RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante un cable que puede ser de hasta 8 hilos en su interior, el conector posee estos 8 pines, aunque no siempre se utilizan todos. El conector RJ45 puede ser macho o hembra, aunque lo más común es ver el macho en cables de red de ordenadores, también para conectar a una pared y hacer la conexión más cómoda se puede usar un conector hembra, estos conectores también están en switch de tipo doméstico o empresarial para conectar varios cables RJ45, [el QNAP QGD-1600P analizado aquí](https://www.geeknetic.es/Review/1699/Review-Switch-QNAP-QGD-1600P.html) posee 16 conexiones RJ45 para hasta 16 dispositivos.[[3]]( https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve)
 ### Bornera de 2 puestos
+
+## Referencias
+[3]  https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve
