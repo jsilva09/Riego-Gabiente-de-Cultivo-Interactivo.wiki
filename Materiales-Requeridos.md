@@ -16,7 +16,21 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 ## Elementos usados en la etapa de potencia
 
 ### Transistor 2N2219
-jjjj
+2N2219 es un transistor tipo NPN , por lo tanto el colector y el emisor se dejarán abiertos (En polarización inversa)cuando la base se mantenga en tierra y esté cerrado (En polarización directa) cuando la señal entra por la base. Este transistor  puede amplificar pequeñas corrientes a tensiones pequeñas o medias; por lo que se puede usar como parte de un sistema para variar la velocidad de motores pequeños o para la activación de válvulas.
+Las caracteristicas del  2N2219 son las siguientes:
+
+
+Polaridad del transistor: | NPN
+-- | --
+Voltaje colector emisor (Vceo): | 30V
+Voltaje colector base (Vcbo): | 75V
+Voltaje emisor base (Vebo): | 6V
+Voltaje saturación colector emisor: | 1V
+Corriente máxima colector: | 0.6A
+Disipación de potencia: | 225 mW
+Montaje: | SMD
+Empaquetado: | SOT-23-3
+Temperatura de trabajo: | -55º C a 150º C
 
 ### Diodo 1N4004
 jjjj
