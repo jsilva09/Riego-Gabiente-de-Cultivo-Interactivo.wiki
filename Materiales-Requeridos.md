@@ -33,10 +33,30 @@ Empaquetado: | SOT-23-3
 Temperatura de trabajo: | -55º C a 150º C
 
 ### Diodo 1N4004
-jjjj
+Este diodo es ideal para implementarze como rectificador de fuente de alimentación o como supresor de picos de corriente en bobinas o relés. Las caracteristicas del  Diodo 1N4004 son las siguientes[[1]](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&curPageLogUid=zQ6XA5UT31Is):
+
+Tipo de producto: |tubo rectificador
+-- | --
+Modelo: | 1N4007 M7
+Propósito: | diodo Schottky
+Voltaje de resistencia: | 1000V
+Corriente eléctrica: | 1A
+Características: | diodo para contacto puntual
+Estructura: | diodo de contacto puntual
 
 ### Relay JQC-3F-1C
-jjj
+Un relay es un dispositivo que principalmente se usa en sistemas que requieran controlar una carga o usar un interruptor que pueda ser controlado eléctricamente.  En particular las características del  relay jqc 3f 1c  son las siguientes[[4]](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/):
+
+Código: | JQC-3F-1C-12VDC
+-- | --
+Nombre del producto: | Power PCB Relay
+Marca: | LTonic
+Modelo: | JQC-3F-1C
+Voltaje de la bobina: | DC 12 V
+Carga nominal: | 7A 240VAC 10A 28VDC 10A 125VAC 10A 28VDC
+Número de pines: | 5
+Tamaño (aprox.): | 1.9×1.5×1.5cm / 0.7 “x 0.6” x 0.6 “(L * W * H)
+
 
 ## Conectores
 ### RJ45
@@ -50,6 +70,9 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 ### Bornera de 2 puestos
 
 ## Referencias
+[1] https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&curPageLogUid=zQ6XA5UT31Is
+
+
 [2] https://www.vistronica.com/index.php?controller=attachment&id_attachment=426
 [3]  https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve
-[4]
+[4] https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/
