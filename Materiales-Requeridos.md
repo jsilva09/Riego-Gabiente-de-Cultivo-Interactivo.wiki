@@ -17,7 +17,7 @@ Para la implementación del sistema se utilizarán 3 bombas peristálticas y 2 e
 
 ### Transistor 2N2219
 2N2219 es un transistor tipo NPN , por lo tanto el colector y el emisor se dejarán abiertos (En polarización inversa)cuando la base se mantenga en tierra y esté cerrado (En polarización directa) cuando la señal entra por la base. Este transistor  puede amplificar pequeñas corrientes a tensiones pequeñas o medias; por lo que se puede usar como parte de un sistema para variar la velocidad de motores pequeños o para la activación de válvulas.
-Las caracteristicas del  2N2219 son las siguientes:
+Las caracteristicas del  2N2219 son las siguientes[[2]](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426):
 
 
 Polaridad del transistor: | NPN
@@ -50,4 +50,6 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 ### Bornera de 2 puestos
 
 ## Referencias
+[2] https://www.vistronica.com/index.php?controller=attachment&id_attachment=426
 [3]  https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve
+[4]
