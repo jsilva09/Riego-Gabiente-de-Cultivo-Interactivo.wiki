@@ -54,7 +54,7 @@ El siguiente diagrma consta de 3 tanques pequeños para el almacenamiento de fer
 ### Diagrama de Flujo
 
 <p align="center">
-<img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fad0657d-e6d0-467a-acf8-dd84c6b0a896/Untitled.png" width="300">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/main/Imagenes/Diagrama%20Flujo.png" width="300">
 </p>
 
 
