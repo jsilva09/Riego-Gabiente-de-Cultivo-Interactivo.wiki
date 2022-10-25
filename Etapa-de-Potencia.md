@@ -1,4 +1,4 @@
-## [Esquemáticos](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
+## [Esquemáticos](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Placa%20Proyecto%20Final) 
 
 Para el diseño de la placa que contiene la etapa de potencia del sistema de riego se utilizó el software KiCad. Cada uno de los esquemáticos de los circuitos, así como la placa final, se encuentran a continuación:
 
@@ -35,7 +35,7 @@ En este caso, el circuito utilizado para gestionar el estado de las electroválv
 
 
 
-## [Ruteo](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia/gerbers)
+## [Ruteo](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Placa%20Proyecto%20Final/gerbers)
 
 Por medio de la herramienta "Editor de Placas" del software KiCad se diseñó la PCB del sistema de riego, ruteando todos sus componentes según los requerimientos de corriente y siguiendo las [normas respectivas](##Normas). El resultado se ilustra a continuación:
 
@@ -44,7 +44,7 @@ Por medio de la herramienta "Editor de Placas" del software KiCad se diseñó la
 </p>
 
 
-## [Placa 3D](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
+## [Placa 3D](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Placa%20Proyecto%20Final) 
 
 Una vez listo el ruteado de la PCB, se obtiene una representación más real de la misma por medio de la herramienta "Visor 3D". El resultado a continuación:
 
