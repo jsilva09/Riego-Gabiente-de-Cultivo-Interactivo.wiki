@@ -89,6 +89,16 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 
 ### Bornera de 2 puestos
 
+Este es un tipo de terminal altamente utilizado en PCBs, protoboards, etc. El cual permite acoplar y ajustar Cables de  Calibre 14AWG a 26AWG, asegurando de esta manera una mayor sujecion entre los terminales y los cables de conexión. Las caracteristicas de este dispositivo son las siguientes [[6]](https://www.zamux.co/bornera-de-2-pines-azul-con-tornillos):
+
+Bornera | 2 Pines Azul (T-Block)
+-- | --
+Voltaje Maximo Soportado | 300VAC
+Corriente Maxima | 10A
+Separacion entre pines | 5mm
+Tipo de Tornillo | M3
+
+
 ## Referencias
 [1] Aliexpress (no date) Kit surtido de diodos Schottky de conmutación rápida, SMD de 100 piezas, M7, 1N4007, M4, 1N4004, M1, 1N4001, M2, 1N4002, juego de diodos Schottky, Aliexpress. Aliexpress. Available at: [source 1](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&amp;algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&amp;algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&amp;pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&amp;pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&amp;curPageLogUid=zQ6XA5UT31Is) (Accessed: October 26, 2022).
 
@@ -96,12 +106,15 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 [2] [Source 2](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426)
 
 
-[3]  ¿Qué es rj45 y para qué sirve? - definición (no date) GEEKNETIC. Available at: [source3](https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve) (Accessed: October 26, 2022). 
+[3]  ¿Qué es rj45 y para qué sirve? - definición (no date) GEEKNETIC. Available at: [source 3](https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve) (Accessed: October 26, 2022). 
 
 
 
-[4] Rele 12V-10A JQC-3F-1C-12VDC (2022) Electronica J&amp;M. Available at: [source4](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/) (Accessed: October 26, 2022). 
+[4] Rele 12V-10A JQC-3F-1C-12VDC (2022) Electronica J&amp;M. Available at: [source 4](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/) (Accessed: October 26, 2022). 
 
 
 
-[5] Convertidor voltaje DC-DC step-down 3A LM2596 (no date) Naylamp Mechatronics - Perú. Available at: [Source](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html) (Accessed: October 26, 2022). 
+[5] Convertidor voltaje DC-DC step-down 3A LM2596 (no date) Naylamp Mechatronics - Perú. Available at: [Source 5](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html) (Accessed: October 26, 2022). 
+
+
+[6] Bornera de 2 Pines Azul Con Tornillos (no date) Zamux Electrónica. Available at: [Soruce 6](https://www.zamux.co/bornera-de-2-pines-azul-con-tornillos) (Accessed: October 26, 2022). 
