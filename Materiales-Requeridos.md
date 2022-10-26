@@ -60,7 +60,24 @@ Carga nominal: | 7A 240VAC 10A 28VDC 10A 125VAC 10A 28VDC
 Número de pines: | 5
 Tamaño (aprox.): | 1.9×1.5×1.5cm / 0.7 “x 0.6” x 0.6 “(L * W * H)
 
-## Conversor Dc-Dc de 12 a 5V
+## Modulo Lm2596 Dc-dc Convertidor Reductor
+El convertidor DC-DC LM2596 es un regulador de tipo conmutado reductor (Step-Down o Buck) el cuenta con un nivel muy eficiente de conversión,  además de una excelente regulación de línea y un bajo voltaje de rizado. Así mismo, es importante mencionar que  este módulo reduce al mínimo el uso de componentes externos con el fin de  simplificar el diseño de fuentes de alimentación. Asegurando valores de salida de entre 1.23 V y 37 V , si tiene valores de voltaje de entrada entre 4.5 V y 40V. Las características de este módulo son las siguientes[[5]](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html):
+Convertidor DC-DC Buck | LM2596
+-- | --
+Voltaje de entrada | 4.5V a 40V DC
+Voltaje de salida | 1.23V a 37V DC
+Potencia de salida | 25W
+Eficiencia de conversión | 92%
+Regulación de carga | S (I) ≤ 0.5%.
+Regulación de voltaje | S (u) ≤ 0.5%.
+Frecuencia de Trabajo | 150KHz
+Ripple en la salida |  30mV (máx.) 20M bandwidth
+Protección de sobre-temperatura | SI (apaga la salida)
+Protección de corto circuito | SI (hasta 5A)
+Protección limitadora de corriente | SI
+Protección frente a inversión de polaridad | NO
+Dimensiones | 43mm X 21mm X 13mm
+
 ## Conectores
 ### RJ45
 RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante un cable que puede ser de hasta 8 hilos en su interior, el conector posee estos 8 pines, aunque no siempre se utilizan todos. El conector RJ45 puede ser macho o hembra, aunque lo más común es ver el macho en cables de red de ordenadores, también para conectar a una pared y hacer la conexión más cómoda se puede usar un conector hembra, estos conectores también están en switch de tipo doméstico o empresarial para conectar varios cables RJ45, [el QNAP QGD-1600P analizado aquí](https://www.geeknetic.es/Review/1699/Review-Switch-QNAP-QGD-1600P.html) posee 16 conexiones RJ45 para hasta 16 dispositivos.[[3]]( https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve)
@@ -84,3 +101,7 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 
 
 [4] Rele 12V-10A JQC-3F-1C-12VDC (2022) Electronica J&amp;M. Available at: [source4](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/) (Accessed: October 26, 2022). 
+
+
+
+[5] Convertidor voltaje DC-DC step-down 3A LM2596 (no date) Naylamp Mechatronics - Perú. Available at: [Source](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html) (Accessed: October 26, 2022). 
