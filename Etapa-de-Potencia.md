@@ -12,8 +12,9 @@ En la parte derecha se encuentran las entradas de alimentación del sistema, las
 En la parte superior se encuentra la parte correspondiente a las bombas peristálticas, en la cual se reciben las 3 señales de control y su tierra digital, por un lado, y por el otro la alimentación con su respectiva tierra analógica. A la salida se obtiene la orden de activación de las bombas, la cual se obtiene por medio de una bornera para cada bomba. El esquema del circuito interno se muestra en la siguiente sección. En la parte inferior se encuentra la parte correspondiente a las electroválvulas, en la cual se reciben las 2 señales de control y su tierra digital, por un lado, y por el otro la alimentación con su respectiva tierra analógica. A la salida se obtiene la orden de activación de las electroválvulas, la cual, al igual que con las bombas, se obtiene por medio de una bornera para cada electroválvula. Cabe aclarar que el esquema del circuito interno es muy similar al utilizado para las bombas, con la adición del voltaje de alimentación de 12 voltios.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425743-cb650f3c-61ca-4d2b-af2c-48ac843c3ac8.jpg" width="900">
+<img src="https://user-images.githubusercontent.com/82488285/198364610-5e4be582-9fdf-47d8-9858-5f9b0462ae82.jpg" width="900">
 </p>
+
 
 
 ### Esquema Circuito Para el Uso de las Bombas
@@ -21,7 +22,7 @@ En la parte superior se encuentra la parte correspondiente a las bombas peristá
 En este caso, el circuito utilizado para gestionar el estado de las bombas se compone de una etapa de switcheo, una etapa de protección y una etapa que indica el estado del actuador. La etapa de switcheo es un circuito básico que utiliza una resistencia, un transistor y un diodo para conmutar un relé por medio de la señal de control de entrada. La etapa de protección consiste en una bobina en la entrada de alimentación, cuyo objetivo es mitigar el ruido que se transmite por dicha entrada. La última etapa se compone de una resistencia con un led, que simplemente indican si el actuador se encuentra encendido o apagado. A la salida del relé se obtiene la señal de activación, cuya tierra analógica se conecta con la tierra analógica de la alimentación y con la tierra digital de las señales de control.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425764-a8f135b1-7f05-44e1-8ca2-d6d17a59b81d.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/198364697-4edfa8e6-27ef-4e85-85a3-52f1d7ec7df5.jpg" width="700">
 </p>
 
 
@@ -30,8 +31,9 @@ En este caso, el circuito utilizado para gestionar el estado de las bombas se co
 En este caso, el circuito utilizado para gestionar el estado de las electroválvulas es muy similar al utilizado para gestionar el estado de las bombas, con la inclusión de una alimentación de 12 voltios en lugar de la alimentación de 5 voltios en el relé que acciona el actuador.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425783-bc8c6708-cdd7-4991-b937-0017db75d060.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/198364791-a65f42b7-5f01-4dc8-895c-63fe7b429793.jpg" width="700">
 </p>
+
 
 
 
@@ -40,8 +42,9 @@ En este caso, el circuito utilizado para gestionar el estado de las electroválv
 Por medio de la herramienta "Editor de Placas" del software KiCad se diseñó la PCB del sistema de riego, ruteando todos sus componentes según los requerimientos de corriente y siguiendo las [normas respectivas](##Normas). El resultado se ilustra a continuación:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425882-251289a8-79d3-453d-9b71-fce43b517c08.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/198364905-f671d96d-62ec-454c-a34b-447d65c484fd.jpg" width="700">
 </p>
+
 
 
 ## [Placa 3D](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Placa%20Proyecto%20Final) 
@@ -51,15 +54,16 @@ Una vez listo el ruteado de la PCB, se obtiene una representación más real de 
 ### Cara Frontal
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425895-835d0465-fa53-4c47-b64e-e62ee4ce149b.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/198365056-2a2d3bee-7f58-4c65-ba4a-26657b15c3a4.jpg" width="700">
 </p>
 
 
 ### Cara Posterior
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/197425909-4b884258-ebf3-411e-b300-0e64de1a9fc6.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/198365183-ad4c9a50-f197-4dad-8c98-9d48b6fd9f10.jpg" width="700">
 </p>
+
 
 
 ## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
