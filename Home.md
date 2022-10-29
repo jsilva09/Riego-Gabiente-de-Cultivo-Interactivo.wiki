@@ -53,17 +53,11 @@ El siguiente diagrma consta de 3 tanques pequeños para el almacenamiento de fer
 
 ### Diagrama de Flujo
 
-El diagrama de flujo a continuación resume la rutina para aplicar el fertilizante y realizar el regado de  la planta respectiva. Es importante mencionar que la activación de esta rutina depende directamente del orquestador principal de todo el gabinete de cultivo, y que además esta rutina  tiene como entradas el nivel de agua necesario y el fertilizante que necesita la planta. Esta rutina de una manera general consiste de cuatro partes principales, una de confirmación , una de selección de fertilizante,  una de activación de goteo  y por último una de llenado de 
-tanque. 
+El diagrama de flujo construido resume la rutina para aplicar el fertilizante y realizar el regado de  la planta respectiva. Es importante mencionar que la activación de esta rutina depende directamente del orquestador principal de todo el gabinete de cultivo, y que además esta rutina tiene como entradas el nivel de agua necesario y el fertilizante que necesita la planta. Esta rutina de una manera general consiste de cuatro partes principales, una de confirmación, una de selección de fertilizante, una de activación de goteo y por último una de llenado de tanque. 
 
-En primer lugar define si es necesario realizar el resto de la rutina o esperar hasta un siguiente día y luego define si es necesario aplicar fertilizante y de qué tipo. En segundo lugar la función de seleccionar fertilizante   agrega el fertilizante al tanque principal según lo definido por la entrada. En tercer lugar, la función activar goteo  realiza el goteo completo de la mezcla que se halla en el tanque principal. Y por último, la función   Activado llenado de tanque, se encarga de que el tanque quede con un nivel de agua desaseado al final de la rutina.
+En primer lugar define si es necesario realizar el resto de la rutina o esperar hasta un siguiente día y luego define si es necesario aplicar fertilizante y de qué tipo. En segundo lugar la función de seleccionar fertilizante agrega el fertilizante al tanque principal según lo definido por la entrada. En tercer lugar, la función activar goteo realiza el goteo completo de la mezcla que se halla en el tanque principal. Y por último, la función   Activado llenado de tanque, se encarga de que el tanque quede con un nivel de agua desaseado al final de la rutina.
 
 Para una visualización general de todo el sistema del gabinete se recomienda entrar en el siguiente [enlace](https://prezi.com/view/4d9pep3KKW4OjUml6vt5/).
-
-
-<p align="center">
-<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/main/Imagenes/Diagrama%20Flujo.png" width="1200">
-</p>
 
 
 ## Gestión de Tiempos
