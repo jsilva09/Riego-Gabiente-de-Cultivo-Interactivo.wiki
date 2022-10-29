@@ -20,7 +20,7 @@ Corriente de operación: | 100 a 200mA
 
 ### Transistor 2N2219
 2N2219 es un transistor tipo NPN , por lo tanto el colector y el emisor se dejarán abiertos (En polarización inversa)cuando la base se mantenga en tierra y esté cerrado (En polarización directa) cuando la señal entra por la base. Este transistor  puede amplificar pequeñas corrientes a tensiones pequeñas o medias; por lo que se puede usar como parte de un sistema para variar la velocidad de motores pequeños o para la activación de válvulas.
-Las caracteristicas del  2N2219 son las siguientes[[2]](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426):
+Las caracteristicas del  2N2219 son las siguientes [[1]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias):
 
 
 Polaridad del transistor: | NPN
@@ -36,7 +36,7 @@ Empaquetado: | SOT-23-3
 Temperatura de trabajo: | -55º C a 150º C
 
 ### Diodo 1N4004
-Este diodo es ideal para implementarze como rectificador de fuente de alimentación o como supresor de picos de corriente en bobinas o relés. Las caracteristicas del  Diodo 1N4004 son las siguientes[[1]](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&curPageLogUid=zQ6XA5UT31Is):
+Este diodo es ideal para implementarze como rectificador de fuente de alimentación o como supresor de picos de corriente en bobinas o relés. Las caracteristicas del  Diodo 1N4004 son las siguientes [[2]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias):
 
 Tipo de producto: |tubo rectificador
 -- | --
@@ -48,7 +48,7 @@ Características: | diodo para contacto puntual
 Estructura: | diodo de contacto puntual
 
 ### Relay JQC-3F-1C
-Un relay es un dispositivo que principalmente se usa en sistemas que requieran controlar una carga o usar un interruptor que pueda ser controlado eléctricamente.  En particular las características del  relay jqc 3f 1c  son las siguientes[[4]](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/):
+Un relay es un dispositivo que principalmente se usa en sistemas que requieran controlar una carga o usar un interruptor que pueda ser controlado eléctricamente.  En particular las características del  relay jqc 3f 1c  son las siguientes [[3]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias):
 
 Código: | JQC-3F-1C-12VDC
 -- | --
@@ -61,7 +61,8 @@ Número de pines: | 5
 Tamaño (aprox.): | 1.9×1.5×1.5cm / 0.7 “x 0.6” x 0.6 “(L * W * H)
 
 ## Modulo Lm2596 Dc-dc Convertidor Reductor
-El convertidor DC-DC LM2596 es un regulador de tipo conmutado reductor (Step-Down o Buck) el cuenta con un nivel muy eficiente de conversión,  además de una excelente regulación de línea y un bajo voltaje de rizado. Así mismo, es importante mencionar que  este módulo reduce al mínimo el uso de componentes externos con el fin de  simplificar el diseño de fuentes de alimentación. Asegurando valores de salida de entre 1.23 V y 37 V , si tiene valores de voltaje de entrada entre 4.5 V y 40V. Las características de este módulo son las siguientes[[5]](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html):
+El convertidor DC-DC LM2596 es un regulador de tipo conmutado reductor (Step-Down o Buck) el cuenta con un nivel muy eficiente de conversión,  además de una excelente regulación de línea y un bajo voltaje de rizado. Así mismo, es importante mencionar que  este módulo reduce al mínimo el uso de componentes externos con el fin de  simplificar el diseño de fuentes de alimentación. Asegurando valores de salida de entre 1.23 V y 37 V , si tiene valores de voltaje de entrada entre 4.5 V y 40V. Las características de este módulo son las siguientes [[4]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias):
+
 Convertidor DC-DC Buck | LM2596
 -- | --
 Voltaje de entrada | 4.5V a 40V DC
@@ -80,7 +81,7 @@ Dimensiones | 43mm X 21mm X 13mm
 
 ## Conectores
 ### RJ45
-RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante un cable que puede ser de hasta 8 hilos en su interior, el conector posee estos 8 pines, aunque no siempre se utilizan todos. El conector RJ45 puede ser macho o hembra, aunque lo más común es ver el macho en cables de red de ordenadores, también para conectar a una pared y hacer la conexión más cómoda se puede usar un conector hembra, estos conectores también están en switch de tipo doméstico o empresarial para conectar varios cables RJ45, [el QNAP QGD-1600P analizado aquí](https://www.geeknetic.es/Review/1699/Review-Switch-QNAP-QGD-1600P.html) posee 16 conexiones RJ45 para hasta 16 dispositivos.[[3]]( https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve)
+RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante un cable que puede ser de hasta 8 hilos en su interior, el conector posee estos 8 pines, aunque no siempre se utilizan todos. El conector RJ45 puede ser macho o hembra, aunque lo más común es ver el macho en cables de red de ordenadores, también para conectar a una pared y hacer la conexión más cómoda se puede usar un conector hembra, estos conectores también están en switch de tipo doméstico o empresarial para conectar varios cables RJ45, [el QNAP QGD-1600P analizado aquí](https://www.geeknetic.es/Review/1699/Review-Switch-QNAP-QGD-1600P.html) posee 16 conexiones RJ45 para hasta 16 dispositivos. [[5]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias)
 
 
 <p align="center">
@@ -89,7 +90,7 @@ RJ45 es un conector que se utiliza para conectar a redes dispositivos mediante u
 
 ### Bornera de 2 puestos
 
-Este es un tipo de terminal altamente utilizado en PCBs, protoboards, etc. El cual permite acoplar y ajustar Cables de  Calibre 14AWG a 26AWG, asegurando de esta manera una mayor sujecion entre los terminales y los cables de conexión. Las caracteristicas de este dispositivo son las siguientes [[6]](https://www.zamux.co/bornera-de-2-pines-azul-con-tornillos):
+Este es un tipo de terminal altamente utilizado en PCBs, protoboards, etc. El cual permite acoplar y ajustar Cables de  Calibre 14AWG a 26AWG, asegurando de esta manera una mayor sujecion entre los terminales y los cables de conexión. Las caracteristicas de este dispositivo son las siguientes [[6]](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#referencias):
 
 Bornera | 2 Pines Azul (T-Block)
 -- | --
@@ -100,21 +101,20 @@ Tipo de Tornillo | M3
 
 
 ## Referencias
-[1] Aliexpress (no date) Kit surtido de diodos Schottky de conmutación rápida, SMD de 100 piezas, M7, 1N4007, M4, 1N4004, M1, 1N4001, M2, 1N4002, juego de diodos Schottky, Aliexpress. Aliexpress. Available at: [source 1](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&amp;algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&amp;algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&amp;pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&amp;pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&amp;curPageLogUid=zQ6XA5UT31Is) (Accessed: October 26, 2022).
+
+[1] [Source 1](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426)
 
 
-[2] [Source 2](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426)
+[2]   Aliexpress (no date) Kit surtido de diodos Schottky de conmutación rápida, SMD de 100 piezas, M7, 1N4007, M4, 1N4004, M1, 1N4001, M2, 1N4002, juego de diodos Schottky, Aliexpress. Aliexpress. Disponible en: [Source 2](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&amp;algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&amp;algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&amp;pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&amp;pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&amp;curPageLogUid=zQ6XA5UT31Is)
 
 
-[3]  ¿Qué es rj45 y para qué sirve? - definición (no date) GEEKNETIC. Available at: [source 3](https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve) (Accessed: October 26, 2022). 
+[3]   Rele 12V-10A JQC-3F-1C-12VDC (2022) Electronica J&amp;M. Disponible en: [Source 3](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/)
 
 
-
-[4] Rele 12V-10A JQC-3F-1C-12VDC (2022) Electronica J&amp;M. Available at: [source 4](https://electronica-jm.com/product/rele-12v-10a-jqc-3f-1c-12vdc/) (Accessed: October 26, 2022). 
-
+[4] Convertidor voltaje DC-DC step-down 3A LM2596 (no date) Naylamp Mechatronics - Perú. Disponible en: [Source 4](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html)
 
 
-[5] Convertidor voltaje DC-DC step-down 3A LM2596 (no date) Naylamp Mechatronics - Perú. Available at: [Source 5](https://naylampmechatronics.com/conversores-dc-dc/196-convertidor-voltaje-dc-dc-step-down-3a-lm2596.html) (Accessed: October 26, 2022). 
+[5]   ¿Qué es rj45 y para qué sirve? - definición (no date) GEEKNETIC. Disponible en: [Source 5](https://www.geeknetic.es/RJ45/que-es-y-para-que-sirve)
 
 
-[6] Bornera de 2 Pines Azul Con Tornillos (no date) Zamux Electrónica. Available at: [Soruce 6](https://www.zamux.co/bornera-de-2-pines-azul-con-tornillos) (Accessed: October 26, 2022). 
+[6]   Bornera de 2 Pines Azul Con Tornillos (no date) Zamux Electrónica. Disponible en: [Source 6](https://www.zamux.co/bornera-de-2-pines-azul-con-tornillos)
