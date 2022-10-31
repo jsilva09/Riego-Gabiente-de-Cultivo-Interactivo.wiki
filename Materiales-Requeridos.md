@@ -102,7 +102,7 @@ Tipo de Tornillo | M3
 
 ## Referencias
 
-[1] [Source 1](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426)
+[1]MMBT2222L General Purpose Transistors, On Semiconductor. Disponible en:  [Source 1](https://www.vistronica.com/index.php?controller=attachment&id_attachment=426)
 
 
 [2]   Aliexpress (no date) Kit surtido de diodos Schottky de conmutación rápida, SMD de 100 piezas, M7, 1N4007, M4, 1N4004, M1, 1N4001, M2, 1N4002, juego de diodos Schottky, Aliexpress. Aliexpress. Disponible en: [Source 2](https://es.aliexpress.com/item/1005003929879288.html?spm=a2g0o.productlist.main.7.27bd1358WYyePC&amp;algo_pvid=a388bb80-0f37-444d-a220-9d499f896af8&amp;algo_exp_id=a388bb80-0f37-444d-a220-9d499f896af8-3&amp;pdp_ext_f=%7B%22sku_id%22%3A%2212000027492429281%22%7D&amp;pdp_npi=2%40dis%21COP%214908.88%214407.98%21%21%214157.52%21%21%402102176616664957239725622d0770%2112000027492429281%21sea&amp;curPageLogUid=zQ6XA5UT31Is)
