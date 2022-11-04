@@ -64,6 +64,13 @@ Una vez listo el ruteado de la PCB, se obtiene una representación más real de 
 <img src="https://user-images.githubusercontent.com/82488285/198365183-ad4c9a50-f197-4dad-8c98-9d48b6fd9f10.jpg" width="700">
 </p>
 
+### Diseño Caja Protectora
+
+Haciendo uso del software Tinkercad se diseñó la caja ilustrada a continuación, la cual tiene como finalidad el brindar protección física a la PCB, aislandola de la humedad, la temperatura y de posibles golpes que afecten el desempeño de la misma.
+
+<p align="center">
+<img src="" width="700">
+</p>
 
 
 ## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
