@@ -67,12 +67,21 @@ A continuación se presenta el diagrama de Gant donde se ilustra la gestión de 
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/b136ca19fd5e220421e10f5fd53422f8ebc9c9c9/Imagenes/Gant_2.png" width="800">
 </p>
 
+**Humedad límite y dosificación de macronutrientes**
+
+Los macronutrientes escenciales para la planta de cannabis son el nitrogeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:
+
+
+Por ende, De acuerdo con las necesidades de Carbonato de Calcio y Magnesio, dadas en la demanda nutricional de las plantas, con un consumo promedio de 2 lts de agua por metro cuadrado día, necesitaremos 0.8 gr de Dolomita por mt2/día, lo cual para 120 días de ciclo de
+cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días.
+
 ## Normas
 
 **Normas para Sistemas de Riego**
 
 - Los fertilizantes y su uso. (FAO,ifa)
 - Manual de normas técnicas colombianas para sistemas de riego y drenaje adoptado en la res. 00132 de 2021 del ministerio de agricultura.
+
 
 
 ## Referencias
