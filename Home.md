@@ -69,7 +69,7 @@ A continuación se presenta el diagrama de Gant donde se ilustra la gestión de 
 
 **Humedad límite y dosificación de macronutrientes**
 
-Los macronutrientes escenciales para la planta de cannabis son el nitrogeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:
+Los macronutrientes escenciales para la planta de cannabis son el nitrogeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:[4]
 
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/1dc95ed2e3b1853ab07893cc2a35e99fb163e02c/Imagenes/macronutrientes.png" width="800">
@@ -77,7 +77,7 @@ Los macronutrientes escenciales para la planta de cannabis son el nitrogeno, pot
 
 
 Por ende, De acuerdo con las necesidades de Carbonato de Calcio y Magnesio, dadas en la demanda nutricional de las plantas, con un consumo promedio de 2 lts de agua por metro cuadrado día, necesitaremos 0.8 gr de Dolomita por mt2/día, lo cual para 120 días de ciclo de
-cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días.
+cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días.[5]
 
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/1dc95ed2e3b1853ab07893cc2a35e99fb163e02c/Imagenes/dosis.png" width="800">
@@ -99,4 +99,10 @@ cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días.
 [2]	Anónimo, “Manual Técnico Buenas Prácticas Agrícolas –Bpa– en La Producción De Tomate Bajo Condiciones Protegidas”, sF. Disponible en: [https://www.fao.org/3/a1374s/a1374s02.pdf](https://www.fao.org/3/a1374s/a1374s02.pdf)
 
 [3]    Alicia, “Nutrientes para las plantas de cannabis: guía para principiantes”, Grow With Jane, 2021. Disponible: [https://growithjane.com/es/nutrientes-cannabis-plantas/](https://growithjane.com/es/nutrientes-cannabis-plantas/)
+
+[4]    Marschner H (1995) Mineral Nutrition of Higher Plants, 2nd Ed.; New York, NY: Academic Press.
+
+[5]   Hoagland, D.R. and Arnon, D.I. (1950) The Water-Culture Method for Growing Plants without Soil.
+California Agricultural Experiment Station, Circular-347.
+
 
