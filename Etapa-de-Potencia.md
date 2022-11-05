@@ -83,11 +83,17 @@ Se puede observar que en el fondo están los huecos donde entran el conector RJ4
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/interno.png" width="700">
 </p>
-Finalmente, se presenta la caja de proteccion del módulo de riego junto a la del módulo de actuadores, las cuales quedan instaladas dentro del gabinete eléctrico.
+Enseguida, se presenta la caja de proteccion del módulo de riego junto a la del módulo de actuadores, las cuales quedan instaladas dentro del gabinete eléctrico.
+
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/carcasa_caja_elec.png" width="700">
 </p>
 
+Finalmente, se presenta a continuación La disposición de la caja eléctrica en el gabinete de autocultivo.
+
+<p align="center">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c1252599fc22d406badafd860cbbe74a5e9a9735/Imagenes/gabinete_caja_electrica.png" width="700">
+</p>
 
  ## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
 
