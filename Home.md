@@ -61,8 +61,11 @@ Para una visualización general de todo el sistema del gabinete se recomienda en
 
 
 ## Gestión de Tiempos
+A continuación se presenta el diagrama de Gant donde se ilustra la gestión de tiempos del sistema de riego por goteo.
 
-
+<p align="center">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/b136ca19fd5e220421e10f5fd53422f8ebc9c9c9/Imagenes/Gant_2.png" width="800">
+</p>
 
 ## Normas
 
