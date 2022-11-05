@@ -69,11 +69,28 @@ Una vez listo el ruteado de la PCB, se obtiene una representación más real de 
 Haciendo uso del software Tinkercad se diseñó la caja ilustrada a continuación, la cual tiene como finalidad el brindar protección física a la PCB, aislandola de la humedad, la temperatura y de posibles golpes que afecten el desempeño de la misma.
 
 <p align="center">
-<img src="" width="700">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/geneal_2_medidas.png" width="700">
+</p>
+
+La vista general en donde se aprecia la tapa de esta caja se presenta a continuación.
+
+<p align="center">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/general_1.png" width="700">
+</p>
+
+Se puede observar que en el fondo están los huecos donde entran el conector RJ45, el conector de 5Vdc y el conector de 12 Vdc.
+
+<p align="center">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/interno.png" width="700">
+</p>
+Finalmente, se presenta la caja de proteccion del módulo de riego junto a la del módulo de actuadores, las cuales quedan instaladas dentro del gabinete eléctrico.
+<p align="center">
+<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/carcasa_caja_elec.png" width="700">
 </p>
 
 
-## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
+ ## [Normas](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/tree/main/Riego_potencia) 
+
 
 **Normas para la Construcción de la Placa**
 
