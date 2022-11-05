@@ -69,7 +69,7 @@ A continuación se presenta el diagrama de Gant donde se ilustra la gestión de 
 
 **Humedad límite y dosificación de macronutrientes**
 
-Los macronutrientes escenciales para la planta de cannabis son el nitrogeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:[4]
+Los macro-nutrientes esenciales para la planta de cannabis son el nitrógeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:[4]
 
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/1dc95ed2e3b1853ab07893cc2a35e99fb163e02c/Imagenes/macronutrientes.png" width="800">
