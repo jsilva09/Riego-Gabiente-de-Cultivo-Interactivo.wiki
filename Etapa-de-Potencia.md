@@ -42,7 +42,7 @@ En este caso, el circuito utilizado para gestionar el estado de las electroválv
 Por medio de la herramienta "Editor de Placas" del software KiCad se diseñó la PCB del sistema de riego, ruteando todos sus componentes según los requerimientos de corriente y siguiendo las [normas respectivas](##Normas). El resultado se ilustra a continuación:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/200155056-c59bb22c-fc6c-408e-bc20-80e05a3d42b9.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/200183450-5d0efa10-961c-4a94-8bfc-5537ca6d4e14.jpg" width="700">
 </p>
 
 
