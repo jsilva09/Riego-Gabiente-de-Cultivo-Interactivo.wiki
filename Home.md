@@ -69,7 +69,7 @@ A continuación se presenta el diagrama de Gant donde se ilustra la gestión de 
 
 **Humedad límite y dosificación de macronutrientes**
 
-Los macro-nutrientes esenciales para la planta de cannabis son el nitrógeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad:[4]
+Los macro-nutrientes esenciales para la planta de cannabis son el nitrógeno, potasio y magnesio como se ilustra a continuación con su respectiva cantidad [[4]]().
 
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/1dc95ed2e3b1853ab07893cc2a35e99fb163e02c/Imagenes/macronutrientes.png" width="800">
@@ -77,7 +77,7 @@ Los macro-nutrientes esenciales para la planta de cannabis son el nitrógeno, po
 
 
 Por ende, De acuerdo con las necesidades de Carbonato de Calcio y Magnesio, dadas en la demanda nutricional de las plantas, con un consumo promedio de 2 lts de agua por metro cuadrado día, necesitaremos 0.8 gr de Dolomita por mt2/día, lo cual para 120 días de ciclo de
-cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días.[5]
+cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días [[5]]().
 
 <p align="center">
 <img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/1dc95ed2e3b1853ab07893cc2a35e99fb163e02c/Imagenes/dosis.png" width="800">
