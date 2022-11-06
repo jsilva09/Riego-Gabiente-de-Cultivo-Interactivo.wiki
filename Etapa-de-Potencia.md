@@ -84,7 +84,7 @@ La vista general en donde se aprecia la tapa de esta caja se presenta a continua
 Se puede observar que en el fondo están los huecos donde entran el conector RJ45, el conector de 5Vdc y el conector de 12 Vdc.
 
 <p align="center">
-<img src="https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/blob/c6eee59fdbbf0b93dec6b71b44939596ab5bcbaf/Imagenes/interno.png" width="700">
+<img src="https://github.com/iltamayop/Riego-Gabiente-de-Cultivo-Interactivo/blob/ea9a2fe72ecbcb72b60ae4de8bb187a1b12e6066/Imagenes/vista%20final.png" width="700">
 </p>
 Enseguida, se presenta la caja de proteccion del módulo de riego junto a la del módulo de actuadores, las cuales quedan instaladas dentro del gabinete eléctrico.
 
