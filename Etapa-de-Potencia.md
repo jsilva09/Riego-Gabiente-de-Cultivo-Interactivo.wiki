@@ -86,6 +86,7 @@ Se puede observar que en el fondo están los huecos donde entran el conector RJ4
 <p align="center">
 <img src="https://github.com/iltamayop/Riego-Gabiente-de-Cultivo-Interactivo/blob/ea9a2fe72ecbcb72b60ae4de8bb187a1b12e6066/Imagenes/vista%20final.png" width="700">
 </p>
+
 Enseguida, se presenta la caja de proteccion del módulo de riego junto a la del módulo de actuadores, las cuales quedan instaladas dentro del gabinete eléctrico.
 
 <p align="center">
