@@ -7,19 +7,20 @@ Para el diseño de la placa que contiene la etapa de potencia del sistema de rie
 
 El esquema general del sistema se encuentra a continuación. A su izquierda se encuentra el conector RJ45 que se utiliza para recibir las 5 señales de control de las bombas (3) y las electroválvulas (2) junto con su respectiva tierra, señales que vienen directamente de la unidad de procesamiento central. Cabe resaltar que dicha tierra es una tierra digital debido a la naturaleza de datos que se están transmitiendo por el cable. Además, al ser señales de on/off no es necesario emplear ningún protocolo para transmitir la información a través de dicho cable.
 
-En la parte derecha se encuentran las entradas de alimentación del sistema, las cuales corresponden a un puerto jack para la alimentación de 12 voltios de las electroválvulas y una bornera para la alimentación de 5 voltios que utilizan todos los circuitos internos. Cabe destacar que estos 5 voltios se obtienen de un [conversor de 12 a 5 voltios](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#conversor-dc-dc-de-12-a-5v).
+En la parte derecha se encuentran las entradas de alimentación del sistema, las cuales corresponden a una bornera para la alimentación de 12 voltios de las electroválvulas y una bornera para la alimentación de 5 voltios que utilizan todos los circuitos internos. Cabe destacar que estos 5 voltios se obtienen de un [conversor de 12 a 5 voltios](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos#conversor-dc-dc-de-12-a-5v). Además, se incluyó una bobina en las entradas de alimentación para mitigar el ruido.
 
 En la parte superior se encuentra la parte correspondiente a las bombas peristálticas, en la cual se reciben las 3 señales de control y su tierra digital, por un lado, y por el otro la alimentación con su respectiva tierra analógica. A la salida se obtiene la orden de activación de las bombas, la cual se obtiene por medio de una bornera para cada bomba. El esquema del circuito interno se muestra en la siguiente sección. En la parte inferior se encuentra la parte correspondiente a las electroválvulas, en la cual se reciben las 2 señales de control y su tierra digital, por un lado, y por el otro la alimentación con su respectiva tierra analógica. A la salida se obtiene la orden de activación de las electroválvulas, la cual, al igual que con las bombas, se obtiene por medio de una bornera para cada electroválvula. Cabe aclarar que el esquema del circuito interno es muy similar al utilizado para las bombas, con la adición del voltaje de alimentación de 12 voltios.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/198364610-5e4be582-9fdf-47d8-9858-5f9b0462ae82.jpg" width="900">
+<img src="https://user-images.githubusercontent.com/82488285/200238082-e1ed5f7d-820f-4e3c-b002-efd0cdd8daae.jpg" width="900">
 </p>
+
 
 
 
 ### Esquema Circuito Para el Uso de las Bombas
 
-En este caso, el circuito utilizado para gestionar el estado de las bombas se compone de una etapa de switcheo, una etapa de protección y una etapa que indica el estado del actuador. La etapa de switcheo es un circuito básico que utiliza una resistencia, un transistor y un diodo para conmutar un relé por medio de la señal de control de entrada. La etapa de protección consiste en una bobina en la entrada de alimentación, cuyo objetivo es mitigar el ruido que se transmite por dicha entrada. La última etapa se compone de una resistencia con un led, que simplemente indican si el actuador se encuentra encendido o apagado. A la salida del relé se obtiene la señal de activación, cuya tierra analógica se conecta con la tierra analógica de la alimentación y con la tierra digital de las señales de control.
+En este caso, el circuito utilizado para gestionar el estado de las bombas se compone de una etapa de switcheo, una etapa de protección y una etapa que indica el estado del actuador. La etapa de switcheo es un circuito básico que utiliza una resistencia, un transistor y un diodo para conmutar un relé por medio de la señal de control de entrada. La etapa de protección consiste en una bobina en la entrada de alimentación (ilustrada en el esquema general), cuyo objetivo es mitigar el ruido que se transmite por dicha entrada. La última etapa se compone de una resistencia con un led, que simplemente indican si el actuador se encuentra encendido o apagado. A la salida del relé se obtiene la señal de activación, cuya tierra analógica se conecta con la tierra analógica de la alimentación y con la tierra digital de las señales de control.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/82488285/198364697-4edfa8e6-27ef-4e85-85a3-52f1d7ec7df5.jpg" width="700">
@@ -42,7 +43,7 @@ En este caso, el circuito utilizado para gestionar el estado de las electroválv
 Por medio de la herramienta "Editor de Placas" del software KiCad se diseñó la PCB del sistema de riego, ruteando todos sus componentes según los requerimientos de corriente y siguiendo las [normas respectivas](##Normas). El resultado se ilustra a continuación:
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/200183450-5d0efa10-961c-4a94-8bfc-5537ca6d4e14.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/200239061-d921192b-60ad-463b-bd87-ea12781d4547.jpg" width="700">
 </p>
 
 
@@ -55,17 +56,17 @@ Una vez listo el ruteado de la PCB, se obtiene una representación más real de 
 ### Cara Frontal
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/200155077-0269da1d-20f5-4045-86bd-ef88400c4c2a.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/200239141-6b2f5066-48df-41da-9dd0-409bb106cd67.jpg" width="700">
 </p>
-
 
 
 
 ### Cara Posterior
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/200143369-f68fec45-db23-4b98-9805-cb8b4d05bacc.jpg" width="700">
+<img src="https://user-images.githubusercontent.com/82488285/200239193-d6e09762-4382-4057-a238-4b6b3e675e06.jpg" width="700">
 </p>
+
 
 
 
