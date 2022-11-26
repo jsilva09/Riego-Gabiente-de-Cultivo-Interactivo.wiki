@@ -116,7 +116,7 @@ Teniendo en cuenta las normas que se encuentran en [[1]](https://drive.google.co
 
 ## Montaje Físico
 
-Después de la etapa de diseño, se construyó la placa por medio del fabricante de prototipos JLCPCB, el resultado parcial a continuación:
+Después de la etapa de diseño, se construyó la placa por medio del fabricante de prototipos [JLCPCB](https://jlcpcb.com/), el resultado parcial a continuación:
 
 ### Cara Frontal
 
