@@ -134,6 +134,17 @@ Después de la etapa de diseño, se construyó la placa por medio del fabricante
 
 Se puede observar la cara superior de la placa con casi la totalidad de los componentes soldados, haciendo falta los diodos superficiales que se soldaron posteriormente. En el caso de la cara posterior, al momento de tomar la foto hacía falta soldar las borneras de entrada y salida, así como también el conector RJ45.
 
+
+### Sistema de Riego
+
+Haciendo uso de los [materiales requeridos](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos), se construyó el siguiente sistema de regado, con un tanque de agua, tres tanques de fertilizantes y las diferentes bombas y electroválvulas que controlan los suministros:
+
+<p align="center">
+<img src="" width="500">
+</p>
+
+
+
 ## Referencias
 
 [1]   IPC Designer Certification CID, "IPC PCB Designers Certification - Study Guide", Designers Council, 2016. Disponible en: https://drive.google.com/file/d/1sRoVv3UpkkW9lRWvpXItrszYJ7POOIxs/view
