@@ -114,9 +114,25 @@ Teniendo en cuenta las normas que se encuentran en [[1]](https://drive.google.co
 </p>
 
 
+## Montaje Físico
+
+Después de la etapa de diseño, se construyó la placa por medio del fabricante de prototipos JLCPCB, el resultado parcial a continuación:
+
+### Cara Frontal
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/204097411-9fbf359b-94b9-4a6c-b725-754e716a7c78.jpg" width="500">
+</p>
 
 
-## Pruebas
+### Cara Posterior
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/204097460-30dda76e-deba-4ff0-8678-972fba626bed.jpg" width="500">
+</p>
+
+
+Se puede observar la cara superior de la placa con casi la totalidad de los componentes soldados, haciendo falta los diodos superficiales que se soldaron posteriormente. En el caso de la cara posterior, al momento de tomar la foto hacía falta soldar las borneras de entrada y salida, así como también el conector RJ45.
 
 ## Referencias
 
