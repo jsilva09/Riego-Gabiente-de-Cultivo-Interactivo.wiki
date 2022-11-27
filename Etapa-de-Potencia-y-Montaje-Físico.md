@@ -140,9 +140,31 @@ Se puede observar la cara superior de la placa con casi la totalidad de los comp
 Haciendo uso de los [materiales requeridos](https://github.com/jsilva09/Riego-Gabiente-de-Cultivo-Interactivo/wiki/Materiales-Requeridos), se construyó el siguiente sistema de regado, con un tanque de agua, tres tanques de fertilizantes y las diferentes bombas y electroválvulas que controlan los suministros:
 
 <p align="center">
-<img src="" width="500">
+<img src="https://user-images.githubusercontent.com/82488285/204113271-28941eba-a892-4c42-bf27-3dac9c4736f6.jpg" width="500">
 </p>
 
+En el interior de los tanques de los fertilizantes se pueden evidenciar las bombas:
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/82488285/204113352-23984126-31e1-4ed5-b51d-f2004b81b439.jpg" width="300">
+</p>
+
+### Ubicación de la Placa
+
+Además, se ubicó la PCB diseñada y construida dentro del gabinete eléctrico dispuesto para ello. Cabe resaltar que en este gabinete no solo se encuentra dicha PCB, también se encuentra la PCB de la parte de actuadores, algunas fuentes y conversores, entre otras cosas. El resultado a continuación:
+
+<p align="center">
+<img src="" width="300">
+</p>
+
+
+### Montaje Final
+
+Finalmente se ubicó el sistema diseñado en el gabinete de autocultivo. El resultado a continuación:
+
+<p align="center">
+<img src="" width="300">
+</p>
 
 
 ## Referencias
