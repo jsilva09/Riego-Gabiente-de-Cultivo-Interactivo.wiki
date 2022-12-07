@@ -134,8 +134,6 @@ Después de la etapa de diseño, se construyó la placa por medio del fabricante
 
 
 
-Se puede observar la cara superior de la placa con casi la totalidad de los componentes soldados, haciendo falta los diodos superficiales que se soldaron posteriormente. En el caso de la cara posterior, al momento de tomar la foto hacía falta soldar las borneras de entrada y salida, así como también el conector RJ45.
-
 
 ### Sistema de Riego
 
