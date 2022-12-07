@@ -121,15 +121,17 @@ Después de la etapa de diseño, se construyó la placa por medio del fabricante
 ### Cara Frontal
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/204097411-9fbf359b-94b9-4a6c-b725-754e716a7c78.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/82488285/206319704-4c7365ef-0e8a-4285-af9a-a71d5ec8e782.jpg" width="500">
 </p>
+
 
 
 ### Cara Posterior
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/82488285/204097460-30dda76e-deba-4ff0-8678-972fba626bed.jpg" width="500">
+<img src="https://user-images.githubusercontent.com/82488285/206321055-538d3133-548a-4a61-8f7b-c5e12f6647ff.jpg" width="500">
 </p>
+
 
 
 Se puede observar la cara superior de la placa con casi la totalidad de los componentes soldados, haciendo falta los diodos superficiales que se soldaron posteriormente. En el caso de la cara posterior, al momento de tomar la foto hacía falta soldar las borneras de entrada y salida, así como también el conector RJ45.
@@ -151,20 +153,24 @@ En el interior de los tanques de los fertilizantes se pueden evidenciar las bomb
 
 ### Ubicación de la Placa
 
-Además, se ubicó la PCB diseñada y construida dentro del gabinete eléctrico dispuesto para ello. Cabe resaltar que en este gabinete no solo se encuentra dicha PCB, también se encuentra la PCB de la parte de actuadores, algunas fuentes y conversores, entre otras cosas. El resultado a continuación:
+Además, se ubicó la PCB diseñada y construida dentro del gabinete eléctrico dispuesto para ello. Cabe resaltar que en este gabinete no solo se encuentra dicha PCB, también se encuentra la PCB de la parte de actuadores, algunos conversores, entre otras cosas. El resultado a continuación:
 
 <p align="center">
-<img src="" width="300">
+<img src="https://user-images.githubusercontent.com/82488285/206318778-95950fff-97b3-4472-b8e1-57aa0aa2bc2d.jpg" width="500">
 </p>
+
+Cabe aclarar que la foto fue tomada antes de que los cables que no hacían parte de nuestra placa fueran organizados de una mejor manera.
 
 
 ### Montaje Final
 
-Finalmente se ubicó el sistema diseñado en el gabinete de autocultivo. El resultado a continuación:
+Finalmente se ubicó el sistema de riego diseñado en el gabinete de autocultivo. El resultado a continuación:
 
 <p align="center">
 <img src="" width="300">
 </p>
+
+En este se ilustra la ubicación del gabinete eléctrico (encerrado por el círculo rojo) y la ubicación del sistema de riego (encerrado por el círculo verde).
 
 
 ## Referencias
