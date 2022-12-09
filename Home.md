@@ -90,7 +90,11 @@ cultivo representa 96 gr/mt2, es decir 960 kg/ha para el ciclo de 120 días [[5]
 - Los fertilizantes y su uso. (FAO,ifa)
 - Manual de normas técnicas colombianas para sistemas de riego y drenaje adoptado en la res. 00132 de 2021 del ministerio de agricultura.
 
+## Conclusiones de funcionamiento
 
+* Para lograr una mayor exactitud en la dosificacion de los fertilizantes, se debe hacer uso de una bomba peristaltica.
+* Se debe mejorar la integración del modulo del reloj de tiempo real, de tal manera que sea posible llamar a la función de riego cada 24 horas.
+* Se debe asegurar una mejor distribución y mayor protección  en las conexiones entre la tarjeta y las bombas, es posble realizar esto a traves de la implementacion de canaletas en los respectivos cables.
 
 ## Referencias
 
