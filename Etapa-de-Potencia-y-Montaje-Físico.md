@@ -165,8 +165,10 @@ Cabe aclarar que la foto fue tomada antes de que los cables que no hacían parte
 Finalmente se ubicó el sistema de riego diseñado en el gabinete de autocultivo. El resultado a continuación:
 
 <p align="center">
-<img src="" width="300">
+<img src="https://user-images.githubusercontent.com/83550103/206740962-416d2051-c9e8-43d3-bfc3-c725ab8f5a8d.png" width="300">
+<img src="https://user-images.githubusercontent.com/83550103/206741101-d64a6e5d-ee99-4a15-86c6-4f04a88475b5.png" width="300">
 </p>
+
 
 En este se ilustra la ubicación del gabinete eléctrico (encerrado por el círculo rojo) y la ubicación del sistema de riego (encerrado por el círculo verde).
 
